@@ -1,0 +1,167 @@
+:root {
+  --bg: #fff;
+  --accent: #2563eb;
+  --muted: #6b7280;
+  --surface: #f8fafc;
+  --shadow: 0 6px 20px rgba(16,24,40,0.06);
+  --radius: 10px;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--surface);
+  color: #111827;
+}
+
+/* Header */
+.site-header {
+  background: var(--bg);
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Left section */
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+  gap: 10px;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.tag {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  gap: 18px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 500;
+  padding: 6px 8px;
+  border-radius: 8px;
+}
+
+nav a:hover {
+  color: var(--accent);
+  background: #eff6ff;
+}
+
+.cart {
+  position: relative;
+  cursor: pointer;
+}
+
+.cart img {
+  width: 32px;
+  height: 32px;
+}
+
+/* Badge showing cart count */
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: #ef4444;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* Product Section */
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 30px 20px;
+  background: #f9fafb;
+  font-family: Arial, sans-serif;
+}
+
+/* Each product card */
+.product-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+  width: 200px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.product-card h3 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+
+.price {
+  color: #2563eb;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Add to Cart Button */
+.add-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.add-btn:hover {
+  background: #1e40af;
+}
+
+
+
+
+@media (max-width: 700px) {
+  nav {
+    display: none;
+  }
+}
